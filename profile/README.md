@@ -28,6 +28,13 @@ Besplatan GUI klijent za **Ivanti / Pulse Connect Secure** i druge protokole koj
 
 Izvorni Windows ARM64 paket, provjera sertifikata, 2FA dijalog, čuvanje lozinki u sistemskom spremištu i status veze u sistemskoj traci.
 
+## Još naših javnih projekata
+
+| Projekat | Namjena |
+| --- | --- |
+| [Advert4 MCP](https://github.com/Electroinvest-me/advert4-mcp) | Povezivanje AI klijenata sa Advert4 servisom za zakazivanje i objavljivanje na društvenim mrežama. |
+| [Social Media Auto Post](https://github.com/Electroinvest-me/social-media-auto-post) | WordPress dodatak za automatsko objavljivanje preko Advert4 servisa. |
+
 ## English
 
 **Electroinvest is a software company from Montenegro.** We build web applications, APIs and server infrastructure, and share useful tools as open-source projects.
