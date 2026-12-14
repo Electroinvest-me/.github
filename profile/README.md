@@ -1,17 +1,37 @@
+<p align="center"><a href="https://electroinvest.me/"><img src="https://raw.githubusercontent.com/Electroinvest-me/.github/main/profile/electroinvest-logo.png" alt="Electroinvest" width="112" height="112"></a></p>
+
 # Electroinvest
 
-Open-source tooling by Electroinvest.
+**Softver iz Crne Gore. Otvoren za sve.**
 
-## 🔐 SecureAccess — cross-platform OpenConnect VPN client
+[Electroinvest](https://electroinvest.me/) razvija web aplikacije, API integracije i serversku infrastrukturu. Ovdje objavljujemo naše projekte otvorenog koda, aplikacije i uputstva.
 
-A free, simple GUI VPN client for **Ivanti / Pulse Connect Secure** (and everything
-else OpenConnect speaks) on **macOS, Windows x64 and Windows ARM64**.
-Install it, add a connection, click **Connect** — the VPN engine and drivers are
-set up for you.
+## IRMS Mac — digitalni potpis na macOS-u
 
-- **Repo:** https://github.com/Electroinvest-me/electroinvest-secureaccess
-- **Download:** https://github.com/Electroinvest-me/electroinvest-secureaccess/releases
-- **License:** GPL-3.0
+Aplikacija koju je razvio **Electroinvest** za povezivanje IRMS portala Crne Gore sa lokalnim potpisivanjem na Mac-u. Podržava MUP elektronsku ličnu kartu uz **SCinterface**, PDF **PAdES** i XML **XAdES** potpise.
 
-Highlights: native Windows ARM64 build, cert-pinning with presets, 2FA prompt,
-saved passwords in the OS secret store, system-tray status, full-tunnel routing.
+- **Sajt i instalacija:** [irms.electroinvest.me](https://irms.electroinvest.me/)
+- **Aplikacija za Apple Silicon:** [preuzmi najnovije izdanje](https://github.com/Electroinvest-me/irms-macos/releases/latest)
+- **Kod i dokumentacija:** [Electroinvest-me/irms-macos](https://github.com/Electroinvest-me/irms-macos)
+- **SCinterface:** [uputstvo za macOS, čitač, CAN i PIN](https://github.com/Electroinvest-me/irms-macos/blob/main/docs/SCINTERFACE.md)
+- **Licenca:** MIT · Community preview
+
+Nezavisni projekat kompanije Electroinvest. Nije službena aplikacija Poreske uprave, MUP-a ili proizvođača SCinterface-a. Sertifikati, PIN-ovi i lična dokumenta ne pripadaju javnim prijavama problema.
+
+## SecureAccess — OpenConnect VPN klijent
+
+Besplatan GUI klijent za **Ivanti / Pulse Connect Secure** i druge protokole koje podržava OpenConnect, za **macOS, Windows x64 i Windows ARM64**.
+
+- **Kod:** [Electroinvest-me/electroinvest-secureaccess](https://github.com/Electroinvest-me/electroinvest-secureaccess)
+- **Preuzimanje:** [javna izdanja](https://github.com/Electroinvest-me/electroinvest-secureaccess/releases)
+- **Licenca:** GPL-3.0
+
+Izvorni Windows ARM64 paket, provjera sertifikata, 2FA dijalog, čuvanje lozinki u sistemskom spremištu i status veze u sistemskoj traci.
+
+## English
+
+**Electroinvest is a software company from Montenegro.** We build web applications, APIs and server infrastructure, and share useful tools as open-source projects.
+
+**[IRMS Mac](https://irms.electroinvest.me/en/)** brings Montenegro IRMS digital signatures to macOS using electronic ID and SCinterface. **[SecureAccess](https://github.com/Electroinvest-me/electroinvest-secureaccess)** is our cross-platform OpenConnect VPN client. See each repository for downloads, setup, supported systems and known limits.
+
+[Company website](https://electroinvest.me/) · [LinkedIn](https://www.linkedin.com/company/electroinvest/) · [Public projects](https://github.com/orgs/Electroinvest-me/repositories)
